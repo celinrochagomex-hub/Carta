@@ -112,10 +112,9 @@ transform:scale(1.08);
 
 <h2 id="textoClique">✨ Clique aqui ✨</h2>
 
-<!-- Envelope agora é um link; troque a URL para o destino desejado -->
-<a class="envelope" href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="Abrir link">
+<div class="envelope" onclick="abrirCarta()" role="button" tabindex="0" aria-label="Abrir carta" onkeydown="if(event.key==='Enter'||event.key===' ') { event.preventDefault(); abrirCarta(); }">
   <div class="flower">🌹</div>
-</a>
+</div>
 
 <div class="message">
 <h1>Pra você 🥰</h1>
