@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Você ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#000,#230012,#50001f);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+color:white;
+}
+
+.container{
+text-align:center;
+padding:20px;
+}
+
+h2{
+margin-bottom:35px;
+color:#ff7fb0;
+animation:pulse 1.5s infinite;
+}
+
+.envelope{
+width:170px;
+height:120px;
+background:#ff4d6d;
+margin:auto;
+position:relative;
+cursor:pointer;
+border-radius:8px;
+transition:.4s;
+box-shadow:0 0 25px rgba(255,0,80,.5);
+}
+
+.envelope:hover{
+transform:scale(1.05);
+}
+
+.envelope:before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+border-left:85px solid transparent;
+border-right:85px solid transparent;
+border-top:60px solid #ff8fab;
+}
+
+.flower{
+font-size:90px;
+position:absolute;
+left:50%;
+top:50%;
+transform:translate(-50%,20px) scale(0);
+opacity:0;
+transition:1s;
+}
+
+.message{
+margin-top:120px;
+opacity:0;
+transform:translateY(20px);
+transition:1s;
+}
+
+.message h1{
+color:#ff7fb0;
+font-size:30px;
+margin-bottom:10px;
+}
+
+.message p{
+font-size:18px;
+color:#fff;
+}
+
+.show .flower{
+transform:translate(-50%,-140px) scale(1.2);
+opacity:1;
+}
+
+.show .message{
+opacity:1;
+transform:translateY(0);
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.08);
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2 id="textoClique">✨ Clique aqui ✨</h2>
+
+<div class="envelope" onclick="abrirCarta()">
+<div class="flower">🌹</div>
+</div>
+
+<div class="message">
+<h1>Pra você 🥰</h1>
+</div>
+
+</div>
+
+<script>
+
+function abrirCarta(){
+
+document.querySelector(".container").classList.add("show");
+
+document.getElementById("textoClique").innerHTML="❤️";
+
+}
+
+</script>
+
+</body>
+</html>
